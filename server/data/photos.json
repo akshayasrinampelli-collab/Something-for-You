@@ -1,0 +1,113 @@
+[
+  {
+    "id": "p-1",
+    "image_url": "/images/photo1.jpg",
+    "storage_path": null,
+    "title": "Always You ❤️",
+    "caption": "And somehow, it's always you.\nSome people become special without even knowing when it happened. ♡",
+    "display_order": 1,
+    "is_published": true,
+    "created_at": "2026-11-14T10:00:00.000Z",
+    "updated_at": "2026-11-14T10:00:00.000Z"
+  },
+  {
+    "id": "p-2",
+    "image_url": "/images/photo2.jpg",
+    "storage_path": null,
+    "title": "The World of You ✨",
+    "caption": "If you ever wonder whether you're special...\nJust remember, someone thinks the world of you.",
+    "display_order": 2,
+    "is_published": true,
+    "created_at": "2026-11-14T10:05:00.000Z",
+    "updated_at": "2026-11-14T10:05:00.000Z"
+  },
+  {
+    "id": "p-3",
+    "image_url": "/images/photo3.jpg",
+    "storage_path": null,
+    "title": "A Little Hint 💌",
+    "caption": "You have no idea how special you are to me.\nBut I hope this little surprise gives you a hint.",
+    "display_order": 3,
+    "is_published": true,
+    "created_at": "2026-11-14T10:10:00.000Z",
+    "updated_at": "2026-11-14T10:10:00.000Z"
+  },
+  {
+    "id": "p-4",
+    "image_url": "/images/photo4.jpg",
+    "storage_path": null,
+    "title": "One Smile Forever 😊",
+    "caption": "If I could save one smile forever,\nI'd probably choose this one of yours.",
+    "display_order": 4,
+    "is_published": true,
+    "created_at": "2026-11-14T10:15:00.000Z",
+    "updated_at": "2026-11-14T10:15:00.000Z"
+  },
+  {
+    "id": "p-5",
+    "image_url": "/images/photo5.jpg",
+    "storage_path": null,
+    "title": "My Favourite View 🌸",
+    "caption": "A face I could never get tired of seeing.\nSome views never lose their magic.",
+    "objectPosition": "top center",
+    "display_order": 5,
+    "is_published": true,
+    "created_at": "2026-11-14T10:20:00.000Z",
+    "updated_at": "2026-11-14T10:20:00.000Z"
+  },
+  {
+    "id": "p-6",
+    "image_url": "/images/photo6.jpg",
+    "storage_path": null,
+    "title": "A Permanent Corner 💗",
+    "caption": "You have a permanent little corner in my heart. ♡\nAnd no, nobody else gets that spot.",
+    "display_order": 6,
+    "is_published": true,
+    "created_at": "2026-11-14T10:25:00.000Z",
+    "updated_at": "2026-11-14T10:25:00.000Z"
+  },
+  {
+    "id": "p-7",
+    "image_url": "/images/photo7.jpg",
+    "storage_path": null,
+    "title": "Sweetest Mystery 💫",
+    "caption": "How did you become this important without even trying?\nThat's still one of life's sweetest mysteries.",
+    "display_order": 7,
+    "is_published": true,
+    "created_at": "2026-11-14T10:30:00.000Z",
+    "updated_at": "2026-11-14T10:30:00.000Z"
+  },
+  {
+    "id": "p-8",
+    "image_url": "/images/photo8.jpg",
+    "storage_path": null,
+    "title": "Every Little Moment 🤍",
+    "caption": "Even the simplest ordinary days feel like poetry\nwhen I get to spend them with you.",
+    "display_order": 8,
+    "is_published": true,
+    "created_at": "2026-11-14T10:35:00.000Z",
+    "updated_at": "2026-11-14T10:35:00.000Z"
+  },
+  {
+    "id": "p-9",
+    "image_url": "/images/photo9.jpg",
+    "storage_path": null,
+    "title": "Between Our Busy Days 🕊️",
+    "caption": "No matter how busy our schedules get,\nevery thought of you brings an instant smile to my face.",
+    "display_order": 9,
+    "is_published": true,
+    "created_at": "2026-11-14T10:40:00.000Z",
+    "updated_at": "2026-11-14T10:40:00.000Z"
+  },
+  {
+    "id": "p-10",
+    "image_url": "/images/photo10.jpg",
+    "storage_path": null,
+    "title": "Today & Always 🎂💖",
+    "caption": "Happy Birthday, Chinnayaa.\nThank you for being my happiest place and my favourite person. ❤️",
+    "display_order": 10,
+    "is_published": true,
+    "created_at": "2026-11-14T10:45:00.000Z",
+    "updated_at": "2026-11-14T10:45:00.000Z"
+  }
+]
