@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: something-for-you
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: USER_PASSWORD
+        value: mylittlesecret
+      - key: ADMIN_PASSWORD
+        value: admin123
+      - key: JWT_SECRET
+        generateValue: true
